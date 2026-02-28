@@ -1,0 +1,11 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/untitled2.dir/main.cpp.obj: dyndep
+
+build CMakeFiles/untitled2.dir/headerfiles/student.cpp.obj: dyndep
+
+build CMakeFiles/untitled2.dir/headerfiles/course.cpp.obj: dyndep
+
+build CMakeFiles/untitled2.dir/headerfiles/utils.cpp.obj: dyndep
+
+build CMakeFiles/untitled2.dir/headerfiles/storage.cpp.obj: dyndep
+

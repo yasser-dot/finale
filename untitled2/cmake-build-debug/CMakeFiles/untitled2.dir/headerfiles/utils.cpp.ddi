@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/untitled2.dir/headerfiles/utils.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}
